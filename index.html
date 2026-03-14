@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LDG SaaS Dashboard</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+display:flex;
+background:#0f172a;
+color:white;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:240px;
+height:100vh;
+background:linear-gradient(180deg,#6366f1,#7c3aed);
+padding:25px;
+position:fixed;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+margin-bottom:40px;
+}
+
+.menu a{
+display:block;
+padding:12px;
+margin-bottom:10px;
+text-decoration:none;
+color:white;
+border-radius:8px;
+transition:0.3s;
+}
+
+.menu a:hover{
+background:rgba(255,255,255,0.2);
+}
+
+/* MAIN */
+
+.main{
+margin-left:240px;
+width:100%;
+}
+
+/* HEADER */
+
+.header{
+padding:20px 40px;
+background:#111827;
+display:flex;
+justify-content:space-between;
+border-bottom:1px solid #222;
+}
+
+.header input{
+padding:10px;
+border:none;
+border-radius:6px;
+background:#1f2937;
+color:white;
+}
+
+/* DASHBOARD */
+
+.dashboard{
+padding:40px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:25px;
+}
+
+/* CARDS */
+
+.card{
+background:#1f2937;
+padding:25px;
+border-radius:12px;
+transition:0.3s;
+border:1px solid #2a3446;
+}
+
+.card:hover{
+transform:translateY(-6px);
+border-color:#6366f1;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.card p{
+color:#9ca3af;
+font-size:14px;
+}
+
+.btn{
+display:inline-block;
+margin-top:15px;
+padding:10px 16px;
+background:#6366f1;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">LDG SaaS</div>
+
+<div class="menu">
+<a href="#">Dashboard</a>
+<a href="#">
+<a href="http://565751.shop/">shop</a>
+<a href="http://565752.shop/">shop</a>
+<a href="http://565753.shop/">shop</a>
+<a href="http://565754.shop/">shop</a>
+<a href="http://565755.shop/">shop</a>
+<a href="http://565756.shop/">shop</a>
+<a href="http://565757.shop/">shop</a>
+<a href="http://565758.shop/">shop</a>
+<a href="http://565759.shop/">shop</a>
+<a href="http://565760.shop/">shop</a>
+<a href="http://565761.shop/">shop</a>
+<a href="http://565762.shop/">shop</a>
+<a href="https://565763.shop/"></a>
+<a href=""></a>
+<a href=""></a></a>
+
+</div>
+
+</div>
+
+<div class="main">
+
+<div class="header">
+<h2>Dashboard</h2>
+<input type="text" placeholder="Search...">
+</div>
+
+<div class="dashboard">
+
+<div class="card">
+<h3>Projects</h3>
+<p>Manage and track your SaaS projects easily.</p>
+<a class="btn" href="#">Open</a>
+</div>
+
+<div class="card">
+<h3>Automation</h3>
+<p>Create automation workflows for your tools.</p>
+<a class="btn" href="#">Start</a>
+</div>
+
+<div class="card">
+<h3>Analytics</h3>
+<p>View detailed usage and traffic reports.</p>
+<a class="btn" href="#">View</a>
+</div>
+
+<div class="card">
+<h3>Team Users</h3>
+<p>Invite and manage your team members.</p>
+<a class="btn" href="#">Manage</a>
+</div>
+
+<div class="card">
+<h3>API Access</h3>
+<p>Connect your apps with API integration.</p>
+<a class="btn" href="#">Docs</a>
+</div>
+
+<div class="card">
+<h3>Billing</h3>
+<p>Manage subscription and payments.</p>
+<a class="btn" href="#">Open</a>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
